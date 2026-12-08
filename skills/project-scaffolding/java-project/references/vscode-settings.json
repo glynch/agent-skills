@@ -1,0 +1,10 @@
+{
+  "java.jdt.ls.java.home": "",
+  "java.configuration.updateBuildConfiguration": "interactive",
+  "java.format.enabled": false,
+  "java.checkstyle.configuration": "${workspaceFolder}/config/checkstyle/checkstyle.xml",
+  "editor.formatOnSave": true,
+  "editor.rulers": [120],
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true
+}

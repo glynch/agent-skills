@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors & IDEs
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# Node / tooling
+node_modules/
+npm-debug.log*
+.npm/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Build & logs
+dist/
+build/
+target/
+*.log
